@@ -1,1 +1,5 @@
-{"base_url": "https://inbum-git.github.io/dental-check/", "endpoint": "", "contact": ""}
+{
+  "base_url": "https://inbum-git.github.io/dental-check/",
+  "endpoint": "https://script.google.com/macros/s/AKfycbxee0LmHermZAvOsbmrF7HwDtw8uuriwR303nsMIZUD9KM0uUQqolexEsIEK2oRni7-Yg/exec",
+  "contact": "전화 010-2885-8948"
+}

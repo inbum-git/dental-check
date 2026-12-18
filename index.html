@@ -113,7 +113,7 @@ footer{text-align:center;font-size:12.5px;color:var(--sub);margin-top:26px}
     <div class="done" id="done"><b>신청이 접수되었습니다.</b>하루 안에 남겨 주신 연락처로 연락드리겠습니다.</div>
   </div>
 
-  <footer>끝까지마케팅 · <span id="contact">연락처 [확정 후 입력]</span></footer>
+  <footer>끝까지마케팅 · <span id="contact">전화 010-2885-8948</span></footer>
 </div>
 
 <script>
@@ -124,7 +124,7 @@ let CFG = { endpoint: "", contact: "" };
 
 async function init() {
   try { CFG = Object.assign(CFG, await (await fetch("config.json", { cache: "no-store" })).json()); } catch (e) {}
-  if (CFG.contact) $("contact").textContent = CFG.contact;
+  if (CFG.contact) $("contact").innerHTML = `<a href="tel:${esc(CFG.contact.replace(/[^0-9]/g, ""))}" style="color:inherit">${esc(CFG.contact)}</a>`;
   const code = new URLSearchParams(location.search).get("c") || "";
   $("code").value = code;
   if (!code) return;
